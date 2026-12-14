@@ -3,10 +3,10 @@ import test from "node:test";
 import { bundle, fakeSocket } from "../../../tests/helpers/plugin-bundle.mjs";
 
 const { connector, plugin, readHeaders, recipientsOf, pollImap, openImap, quote } = await bundle("email-imap", `
-	export { default as connector } from "./external/email-imap/src/mail.ts";
-	export { default as plugin } from "./external/email-imap/src/index.ts";
-	export { readHeaders, recipientsOf, pollImap } from "./external/email-imap/src/poll.ts";
-	export { openImap, quote } from "./external/email-imap/src/client.ts";
+	export { default as connector } from "./packages/plugin-email-imap/src/mail.ts";
+	export { default as plugin } from "./packages/plugin-email-imap/src/index.ts";
+	export { readHeaders, recipientsOf, pollImap } from "./packages/plugin-email-imap/src/poll.ts";
+	export { openImap, quote } from "./packages/plugin-email-imap/src/client.ts";
 `);
 
 const enc = (text) => new TextEncoder().encode(text);
