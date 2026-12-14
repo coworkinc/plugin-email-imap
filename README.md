@@ -1,6 +1,6 @@
 # plugin-email-imap
 
-IMAP: a [Mailflare](https://github.com/hieunc229/mailflare) plugin.
+IMAP: a [Mailflare](https://github.com/coworkinc/mailflare) plugin.
 
 List it in Mailflare's `mailflare.config.json`; the build downloads it:
 
