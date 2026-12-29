@@ -4,7 +4,7 @@ const REQUIRED = ["IMAP_HOST", "IMAP_USER", "IMAP_PASSWORD"];
 
 export default definePlugin({
 	id: "email-imap",
-	version: "1.0.1",
+	version: "1.0.2",
 	mailflare: ">=0.1.0",
 	name: "IMAP",
 	capabilities: ["env"],
